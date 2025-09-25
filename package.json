@@ -1,0 +1,14 @@
+{
+  "name": "f2a6d17fd86602bd",
+  "main": "f2a6d17fd86602bd@396.js",
+  "version": "396.0.0",
+  "homepage": "https://observablehq.com/d/f2a6d17fd86602bd",
+  "author": {
+    "name": "NIU ReDAV",
+    "url": "https://observablehq.com/@niu-redav"
+  },
+  "type": "module",
+  "peerDependencies": {
+    "@observablehq/runtime": "4 - 5"
+  }
+}
